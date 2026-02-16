@@ -1,0 +1,150 @@
+.page{
+  min-height:100vh;
+  display:grid;
+  grid-template-columns: 520px 1fr;
+  background: #f4f4f4;
+}
+
+.left{
+  display:flex;
+  align-items:flex-start;
+  justify-content:flex-start;
+  padding: 52px 0 0 100px;
+}
+
+.right{
+  background-image: url("/assets/bg2.png");
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: 100%;
+}
+
+.card{
+  width: 420px;
+  background: #fff;
+  padding: 60px 38px;
+  border-radius: 2px;
+  box-shadow: 0 24px 60px rgba(0,0,0,0.14);
+}
+
+.brand{
+  margin-bottom: 22px;
+}
+
+.logo{
+  width: 190px;
+  margin-bottom: 40px;
+  height: auto;
+  display:block;
+}
+
+.form{
+  display:flex;
+  flex-direction:column;
+  gap: 14px;
+}
+
+.label{
+  display:flex;
+  flex-direction:column;
+  gap: 6px;
+  font-size: 13px;
+  color: #4A4A4A;
+}
+
+.inputWrap{
+  position:relative;
+}
+
+.input{
+  height: 54px;
+  width: 100%;
+  border: 1px solid rgba(0,0,0,0.25);
+  border-radius: 2px;
+  padding: 0 44px 0 12px;
+  outline: none;
+  background: #fff;
+  font-size: 15px;
+}
+
+.icon{
+  position:absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+  opacity: 0.65;
+}
+
+.smallRow{
+  display:flex;
+  gap: 8px;
+  align-items:center;
+  font-size: 12px;
+  color: #9B9B9B;
+  margin-top: 4px;
+}
+
+.help{
+  margin-top: 8px;
+  font-size: 12px;
+  color: #9B9B9B;
+}
+
+.button{
+  height: 54px;
+  font-size: 15px;
+  border: 0;
+  border-radius: 2px;
+  color: white;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  background: linear-gradient(90deg, #AE23A9, #DC4E1B);
+  margin-top: 10px;
+}
+
+.button:disabled{
+  opacity: 0.75;
+  cursor: not-allowed;
+}
+
+.dividerRow{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin: 14px 0;
+}
+
+.divider{
+  height:1px;
+  flex:1;
+  background: rgba(0,0,0,0.15);
+}
+
+.dividerText{
+  font-size:12px;
+  color: #9B9B9B;
+}
+
+.secondaryButton{
+  height: 46px;
+  border-radius: 2px;
+  border: 1px solid rgba(0,0,0,0.25);
+  background: transparent;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.footerLinks{
+  margin-top: 16px;
+  font-size: 11px;
+  color: #9B9B9B;
+  text-align: center;
+}
+
+.error{
+  color: crimson;
+  font-size: 12px;
+}

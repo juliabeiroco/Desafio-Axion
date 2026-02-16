@@ -1,0 +1,48 @@
+.headerRow{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:16px;
+}
+
+.title{
+  font-size: 20px;
+  letter-spacing: 2px;
+  font-weight:600;
+}
+
+.gradientLine{
+  height:3px;
+  margin-top:12px;
+  background: linear-gradient(90deg, var(--purple), var(--orange));
+}
+
+.grid{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  margin-top:34px;
+}
+
+.card{
+  height: 270px;
+  border-radius:2px;
+  background-size:cover;
+  background-position:center;
+  position:relative;
+  box-shadow:0 14px 30px rgba(0,0,0,0.12);
+  overflow:hidden;
+  transform: translateZ(0);
+}
+
+.cardLabel{
+  position: absolute;
+  left: 18px;
+  bottom: 16px;
+  color: white;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  line-height: 1.1;
+  text-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
